@@ -1,5 +1,355 @@
 [
   {
+    "title": "Pixel Spies",
+    "url": "https://html5.gamemonetize.co/htwi581wi7iu5gnpzf2mh9cromdutr7k/",
+    "icon": "https://img.gamemonetize.com/htwi581wi7iu5gnpzf2mh9cromdutr7k/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Squeegee Crew",
+    "url": "https://html5.gamemonetize.co/2tfc1r9k8g0ls26apzb6x7qzcoq4z1ms/",
+    "icon": "https://img.gamemonetize.com/2tfc1r9k8g0ls26apzb6x7qzcoq4z1ms/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Snack Heist Defense",
+    "url": "https://html5.gamemonetize.co/qyzcmm9v59rijoeup4qpp4eyb5dvp19m/",
+    "icon": "https://img.gamemonetize.com/qyzcmm9v59rijoeup4qpp4eyb5dvp19m/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Popcorn Panic",
+    "url": "https://html5.gamemonetize.co/5xxzwbmw658dyztmww8olobrfzxd0otj/",
+    "icon": "https://img.gamemonetize.com/5xxzwbmw658dyztmww8olobrfzxd0otj/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Gutter Panic",
+    "url": "https://html5.gamemonetize.co/qiirdaprsmfv5d1mj81fyyi4w0qvialw/",
+    "icon": "https://img.gamemonetize.com/qiirdaprsmfv5d1mj81fyyi4w0qvialw/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Swivel Joust",
+    "url": "https://html5.gamemonetize.co/avxr9s2k1hgyp837paqtoblqa4itjrgj/",
+    "icon": "https://img.gamemonetize.com/avxr9s2k1hgyp837paqtoblqa4itjrgj/512x384.jpg",
+    "genre": "Action",
+    "newest": true
+  },
+  {
+    "title": "Tower Demolisher",
+    "url": "https://html5.gamemonetize.co/epvyic3ehsl9bvtyzhlroullyrgx8ht8/",
+    "icon": "https://img.gamemonetize.com/epvyic3ehsl9bvtyzhlroullyrgx8ht8/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Tide Harbor: After the Storm",
+    "url": "https://html5.gamemonetize.co/iwap2ymin8m3fnk6c7s8h795to58r5rk/",
+    "icon": "https://img.gamemonetize.com/iwap2ymin8m3fnk6c7s8h795to58r5rk/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Hole Arena 3D: City Swallow",
+    "url": "https://html5.gamemonetize.co/e8cvzy7a059ls7pd929w6nbmypaah9eg/",
+    "icon": "https://img.gamemonetize.com/e8cvzy7a059ls7pd929w6nbmypaah9eg/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "GORILLAJO",
+    "url": "https://html5.gamemonetize.co/3lr36cb8jle5ahou7dhz2p0sz8z9kl09/",
+    "icon": "https://img.gamemonetize.com/3lr36cb8jle5ahou7dhz2p0sz8z9kl09/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Shawarma street Simulation ",
+    "url": "https://html5.gamemonetize.co/jhtyqoqsv9i0u7xokx5cwefpooaojssx/",
+    "icon": "https://img.gamemonetize.com/jhtyqoqsv9i0u7xokx5cwefpooaojssx/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "The Listener Wrong Door",
+    "url": "https://html5.gamemonetize.co/9yrcao83bq0fwlzye2nbdus5rp08mirf/",
+    "icon": "https://img.gamemonetize.com/9yrcao83bq0fwlzye2nbdus5rp08mirf/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Urban Gang Roguelike",
+    "url": "https://html5.gamemonetize.co/lls3sv7p7gmlu01tzag6navvwivtfo4x/",
+    "icon": "https://img.gamemonetize.com/lls3sv7p7gmlu01tzag6navvwivtfo4x/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Keep The Light Alive",
+    "url": "https://html5.gamemonetize.co/qqcsz8h94l4l4d0yzkkw4wo2t9rx6nzx/",
+    "icon": "https://img.gamemonetize.com/qqcsz8h94l4l4d0yzkkw4wo2t9rx6nzx/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Crash City: Demolition Sandbox",
+    "url": "https://html5.gamemonetize.co/ts37rbqlymzh8ui44j756ys0wd79wzpp/",
+    "icon": "https://img.gamemonetize.com/ts37rbqlymzh8ui44j756ys0wd79wzpp/512x384.jpg",
+    "genre": "Action",
+    "newest": true
+  },
+  {
+    "title": "City Taxi Rush",
+    "url": "https://html5.gamemonetize.co/4mce31oso56bx8ubr0icczlk24wy57c7/",
+    "icon": "https://img.gamemonetize.com/4mce31oso56bx8ubr0icczlk24wy57c7/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "Stormspire",
+    "url": "https://html5.gamemonetize.co/8oa2gr3aex7w5792o372grvlgcbgw4fg/",
+    "icon": "https://img.gamemonetize.com/8oa2gr3aex7w5792o372grvlgcbgw4fg/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "My Mini Airport: Idle Tycoon",
+    "url": "https://html5.gamemonetize.co/bykrol3aad9tgrltzumhh2ei5dbqh4jm/",
+    "icon": "https://img.gamemonetize.com/bykrol3aad9tgrltzumhh2ei5dbqh4jm/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "PetroHaulix: Heavy Fuel Journey",
+    "url": "https://html5.gamemonetize.co/k10e70a4exjoaus8qj27dgubjp5aoyrq/",
+    "icon": "https://img.gamemonetize.com/k10e70a4exjoaus8qj27dgubjp5aoyrq/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "Draw 2 Save",
+    "url": "https://html5.gamemonetize.co/ysxgd9kzxxihiyax7ih7vixa3v5j5syq/",
+    "icon": "https://img.gamemonetize.com/ysxgd9kzxxihiyax7ih7vixa3v5j5syq/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Steal a Dino Egg: Survival",
+    "url": "https://html5.gamemonetize.co/4r47sl6aykxjpno4lj0j8acz8d3waa7v/",
+    "icon": "https://img.gamemonetize.com/4r47sl6aykxjpno4lj0j8acz8d3waa7v/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "RampBlaze: Ultimate Stunts",
+    "url": "https://html5.gamemonetize.co/s90icqt0ayb0sdpfqgt4ookc795dq7v1/",
+    "icon": "https://img.gamemonetize.com/s90icqt0ayb0sdpfqgt4ookc795dq7v1/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "Smash Buildings Fest: Destroy",
+    "url": "https://html5.gamemonetize.co/kfvyhp8vkgvgshn8i5w0ivfdgr8ngn3s/",
+    "icon": "https://img.gamemonetize.com/kfvyhp8vkgvgshn8i5w0ivfdgr8ngn3s/512x384.jpg",
+    "genre": "Action",
+    "newest": true
+  },
+  {
+    "title": "Steal an Egg: Pet Run",
+    "url": "https://html5.gamemonetize.co/yh3l3edknzrfm1dib2f8e56q8g08xhwb/",
+    "icon": "https://img.gamemonetize.com/yh3l3edknzrfm1dib2f8e56q8g08xhwb/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Stuntora: Sky Car Stunt",
+    "url": "https://html5.gamemonetize.co/33tx5uxn694lqhnz67ju1m2bm2b6zrm6/",
+    "icon": "https://img.gamemonetize.com/33tx5uxn694lqhnz67ju1m2bm2b6zrm6/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "ShuttleVanta: Passenger Journey",
+    "url": "https://html5.gamemonetize.co/ukpfhtcun7clqmb5bksruqzrge5br0zw/",
+    "icon": "https://img.gamemonetize.com/ukpfhtcun7clqmb5bksruqzrge5br0zw/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "UrbanRide &amp;ndash; Passenger Pickup City Environmen",
+    "url": "https://html5.gamemonetize.co/t93yxnv8xtskezgz8cgn4v5z4yx2lcer/",
+    "icon": "https://img.gamemonetize.com/t93yxnv8xtskezgz8cgn4v5z4yx2lcer/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "Jungle Rush   Mob Run",
+    "url": "https://html5.gamemonetize.co/570msvqc06bxricm1q4sb1gucruooj36/",
+    "icon": "https://img.gamemonetize.com/570msvqc06bxricm1q4sb1gucruooj36/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Star Shimmer: Avatar Dress Up",
+    "url": "https://html5.gamemonetize.co/zj8vimkia84t5jh3jw66jwtodj6wsr0w/",
+    "icon": "https://img.gamemonetize.com/zj8vimkia84t5jh3jw66jwtodj6wsr0w/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Lost But Found",
+    "url": "https://html5.gamemonetize.co/xm0pv1qrxapykv3mteha41dhpyt2ykot/",
+    "icon": "https://img.gamemonetize.com/xm0pv1qrxapykv3mteha41dhpyt2ykot/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Storm Chaser",
+    "url": "https://html5.gamemonetize.co/cup635tr3ai33n1eyroi1z8zx6opnr0t/",
+    "icon": "https://img.gamemonetize.com/cup635tr3ai33n1eyroi1z8zx6opnr0t/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "Meow By Number",
+    "url": "https://html5.gamemonetize.co/glzlyrd3zqyijjwhk0revtnjezj7z1kp/",
+    "icon": "https://img.gamemonetize.com/glzlyrd3zqyijjwhk0revtnjezj7z1kp/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Coffee Sort Puzzle",
+    "url": "https://html5.gamemonetize.co/ptb5ljsdfajpj0mj4bcuace86jaow01f/",
+    "icon": "https://img.gamemonetize.com/ptb5ljsdfajpj0mj4bcuace86jaow01f/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Pet Run Bridge Of Heart",
+    "url": "https://html5.gamemonetize.co/6sjn7u6cqitqw5rsu38krurdd6b240nb/",
+    "icon": "https://img.gamemonetize.com/6sjn7u6cqitqw5rsu38krurdd6b240nb/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Dumpling Swap: Fun Trading",
+    "url": "https://html5.gamemonetize.co/jq7h508p5yat1aqy7agaa7qwnuhoe088/",
+    "icon": "https://img.gamemonetize.com/jq7h508p5yat1aqy7agaa7qwnuhoe088/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Squishy Dumpling: Unbox ASMR",
+    "url": "https://html5.gamemonetize.co/0pqhvpuqfxtx8ln3qn3khg0c33zukvf3/",
+    "icon": "https://img.gamemonetize.com/0pqhvpuqfxtx8ln3qn3khg0c33zukvf3/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Number Merge Game",
+    "url": "https://html5.gamemonetize.co/cnt69crwepv3wty7ib1mwvxfahqf2cie/",
+    "icon": "https://img.gamemonetize.com/cnt69crwepv3wty7ib1mwvxfahqf2cie/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Dead Space: Black Orbit",
+    "url": "https://html5.gamemonetize.co/26x25qn2lcp669h1n8owgzlg4nodn4aq/",
+    "icon": "https://img.gamemonetize.com/26x25qn2lcp669h1n8owgzlg4nodn4aq/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Hexa Journey",
+    "url": "https://html5.gamemonetize.co/a8r9vt6rzfa04gpc2kgsw2hf3j0u2ded/",
+    "icon": "https://img.gamemonetize.com/a8r9vt6rzfa04gpc2kgsw2hf3j0u2ded/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Brainy Rebirth",
+    "url": "https://html5.gamemonetize.co/46pvab3uawpbups7ya505xvql0sc1z3x/",
+    "icon": "https://img.gamemonetize.com/46pvab3uawpbups7ya505xvql0sc1z3x/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Sort Match Game",
+    "url": "https://html5.gamemonetize.co/bhm7w87qbgh5gvn4gbo7gc0j60wjcp64/",
+    "icon": "https://img.gamemonetize.com/bhm7w87qbgh5gvn4gbo7gc0j60wjcp64/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Mob Color Path",
+    "url": "https://html5.gamemonetize.co/yb228z7qazs4jmhrpnjp909cmp5stseg/",
+    "icon": "https://img.gamemonetize.com/yb228z7qazs4jmhrpnjp909cmp5stseg/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Emoji Guess Game",
+    "url": "https://html5.gamemonetize.co/hr95qkj9azf7hbgw2xnz8ed784y1a16b/",
+    "icon": "https://img.gamemonetize.com/hr95qkj9azf7hbgw2xnz8ed784y1a16b/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Pregnant Mother Simulator: Family Life",
+    "url": "https://html5.gamemonetize.co/t8s94gecgm10cx2vp3thx3ixq4vbcbz8/",
+    "icon": "https://img.gamemonetize.com/t8s94gecgm10cx2vp3thx3ixq4vbcbz8/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Formula Velocity: Grand Rush 3D",
+    "url": "https://html5.gamemonetize.co/7gle5v2ptjyfabrfgsissm6dvdklaocu/",
+    "icon": "https://img.gamemonetize.com/7gle5v2ptjyfabrfgsissm6dvdklaocu/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": " Fuzz Jam: ASMR Color Sort",
+    "url": "https://html5.gamemonetize.co/s58d76dume4pdamj98wubaxzzxx59f1r/",
+    "icon": "https://img.gamemonetize.com/s58d76dume4pdamj98wubaxzzxx59f1r/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Urban Drive X: City Car Simulator  ",
+    "url": "https://html5.gamemonetize.co/2c656w2a77j3fyuduzw6pv149rq6u2hm/",
+    "icon": "https://img.gamemonetize.com/2c656w2a77j3fyuduzw6pv149rq6u2hm/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "SiteForge: Heavy Construction",
+    "url": "https://html5.gamemonetize.co/111upfeof72yuj1l46afmesrh58wiv2c/",
+    "icon": "https://img.gamemonetize.com/111upfeof72yuj1l46afmesrh58wiv2c/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "PradoX: City Passenger Drive",
+    "url": "https://html5.gamemonetize.co/9mk86a1j1heq8x4o2yd0zeza8x0c5g6f/",
+    "icon": "https://img.gamemonetize.com/9mk86a1j1heq8x4o2yd0zeza8x0c5g6f/512x384.jpg",
+    "genre": "3D",
+    "newest": true
+  },
+  {
+    "title": "SuperShot: Bullet Time Shooter",
+    "url": "https://html5.gamemonetize.co/v42lrkehennho8a553bl3ez7fkqym0kf/",
+    "icon": "https://img.gamemonetize.com/v42lrkehennho8a553bl3ez7fkqym0kf/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
     "title": "Rickshaw Rumble 3D",
     "url": "https://html5.gamemonetize.co/7mk6442k1uyi4pemu8gjp0ddfkpsi7tl/",
     "icon": "https://img.gamemonetize.com/7mk6442k1uyi4pemu8gjp0ddfkpsi7tl/512x384.jpg",
@@ -34657,13 +35007,6 @@
     "newest": true
   },
   {
-    "title": "BigHead",
-    "url": "https://html5.gamemonetize.co/m4gogzmvxhqk5tih1b17uz79h7veouij/",
-    "icon": "https://img.gamemonetize.com/m4gogzmvxhqk5tih1b17uz79h7veouij/512x384.jpg",
-    "genre": "Adventure",
-    "newest": true
-  },
-  {
     "title": "Sprunki Troll Platformer",
     "url": "https://html5.gamemonetize.co/vgrwukuu6jh21r2rcgj4ubroxwjp5l3o/",
     "icon": "https://img.gamemonetize.com/vgrwukuu6jh21r2rcgj4ubroxwjp5l3o/512x384.jpg",
@@ -34692,45 +35035,10 @@
     "newest": true
   },
   {
-    "title": "Ramp Bus Stunt Simulator",
-    "url": "https://html5.gamemonetize.co/kt0h2atqrt5kejjevpi97ph6ckg0tw9g/",
-    "icon": "https://img.gamemonetize.com/kt0h2atqrt5kejjevpi97ph6ckg0tw9g/512x384.jpg",
-    "genre": "Action",
-    "newest": true
-  },
-  {
-    "title": "LetsRun",
-    "url": "https://html5.gamemonetize.co/9nb220nkmszhkr1glvukhs88vmtey0zg/",
-    "icon": "https://img.gamemonetize.com/9nb220nkmszhkr1glvukhs88vmtey0zg/512x384.jpg",
-    "genre": "Racing",
-    "newest": true
-  },
-  {
     "title": "Cook Baked Dishes and Desserts",
     "url": "https://html5.gamemonetize.co/6tt0xz78y09l8w0dcm0pothd1vpexr7k/",
     "icon": "https://img.gamemonetize.com/6tt0xz78y09l8w0dcm0pothd1vpexr7k/512x384.jpg",
     "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Sketer Bear Jump",
-    "url": "https://html5.gamemonetize.co/pv2g4qa46woash2vlwhoi6aalqa9ayjk/",
-    "icon": "https://img.gamemonetize.com/pv2g4qa46woash2vlwhoi6aalqa9ayjk/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Stone Sheet Shears",
-    "url": "https://html5.gamemonetize.co/qgcgsh667058s3w49a8dcsjqw2p8euf2/",
-    "icon": "https://img.gamemonetize.com/qgcgsh667058s3w49a8dcsjqw2p8euf2/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Pastry Pop Blast   Bubble Shooter",
-    "url": "https://html5.gamemonetize.co/w9euon0rmteaatp9nh7do14cfkyws0mr/",
-    "icon": "https://img.gamemonetize.com/w9euon0rmteaatp9nh7do14cfkyws0mr/512x384.jpg",
-    "genre": "Shooting",
     "newest": true
   },
   {
@@ -34748,24 +35056,10 @@
     "newest": true
   },
   {
-    "title": "Lollipop Escape Mania",
-    "url": "https://html5.gamemonetize.co/vrb15qx6uz8ja5vr2xl59jnxugho255m/",
-    "icon": "https://img.gamemonetize.com/vrb15qx6uz8ja5vr2xl59jnxugho255m/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
     "title": "Gluttonous Bean",
     "url": "https://html5.gamemonetize.co/00ewrb46e1dpjncmyb4oaiubabholdt6/",
     "icon": "https://img.gamemonetize.com/00ewrb46e1dpjncmyb4oaiubabholdt6/512x384.jpg",
     "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "FlipTheGun",
-    "url": "https://html5.gamemonetize.co/z22yvqrpc17cmoy7pisqv0ac1pdldhit/",
-    "icon": "https://img.gamemonetize.com/z22yvqrpc17cmoy7pisqv0ac1pdldhit/512x384.jpg",
-    "genre": "Shooting",
     "newest": true
   },
   {
@@ -34780,13 +35074,6 @@
     "url": "https://html5.gamemonetize.co/f15sddte014o8cumjvx9oy0n3puiapn7/",
     "icon": "https://img.gamemonetize.com/f15sddte014o8cumjvx9oy0n3puiapn7/512x384.jpg",
     "genre": "Sports",
-    "newest": true
-  },
-  {
-    "title": "Police Driving Vehicles Simulator",
-    "url": "https://html5.gamemonetize.co/dlzzk0ad8o64dwc19xt9052d8l8ltssy/",
-    "icon": "https://img.gamemonetize.com/dlzzk0ad8o64dwc19xt9052d8l8ltssy/512x384.jpg",
-    "genre": "Action",
     "newest": true
   },
   {
@@ -34818,20 +35105,6 @@
     "newest": true
   },
   {
-    "title": "Offroad Jeep Hills Driving",
-    "url": "https://html5.gamemonetize.co/zwg8qrlmqd5hnbd39kgftqa3lm6htdgp/",
-    "icon": "https://img.gamemonetize.com/zwg8qrlmqd5hnbd39kgftqa3lm6htdgp/512x384.jpg",
-    "genre": "Action",
-    "newest": true
-  },
-  {
-    "title": "Galaxy Brick Breaker",
-    "url": "https://html5.gamemonetize.co/py3zv9ry8am8vezvg2od9cfk9uzoe94n/",
-    "icon": "https://img.gamemonetize.com/py3zv9ry8am8vezvg2od9cfk9uzoe94n/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
     "title": "Chicken Jockey hidden lava chicken 2",
     "url": "https://html5.gamemonetize.co/cdmzz3e8mezazt9oa25yw9o1vliud9k9/",
     "icon": "https://img.gamemonetize.com/cdmzz3e8mezazt9oa25yw9o1vliud9k9/512x384.jpg",
@@ -34843,13 +35116,6 @@
     "url": "https://html5.gamemonetize.co/lfu2ypjhb04it98yv0wev1kqymu1lfb6/",
     "icon": "https://img.gamemonetize.com/lfu2ypjhb04it98yv0wev1kqymu1lfb6/512x384.jpg",
     "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "SuperBounce",
-    "url": "https://html5.gamemonetize.co/oouca43ln3kkoow0xb5neoqxxez7tj3t/",
-    "icon": "https://img.gamemonetize.com/oouca43ln3kkoow0xb5neoqxxez7tj3t/512x384.jpg",
-    "genre": "Racing",
     "newest": true
   },
   {
@@ -34895,13 +35161,6 @@
     "newest": true
   },
   {
-    "title": "Realistic Monster Truck Offroad Simulator",
-    "url": "https://html5.gamemonetize.co/oyql8cwsas24prq2plynllt9trjs0tga/",
-    "icon": "https://img.gamemonetize.com/oyql8cwsas24prq2plynllt9trjs0tga/512x384.jpg",
-    "genre": "Action",
-    "newest": true
-  },
-  {
     "title": "Stunt Sprint",
     "url": "https://html5.gamemonetize.co/6wehfwvhqz38sko3kanj7a5btwrrtk6n/",
     "icon": "https://img.gamemonetize.com/6wehfwvhqz38sko3kanj7a5btwrrtk6n/512x384.jpg",
@@ -34923,23 +35182,9 @@
     "newest": true
   },
   {
-    "title": "City Plumber",
-    "url": "https://html5.gamemonetize.co/3o0sfpaj8jbnxdotbci4vdmu9e73sl1w/",
-    "icon": "https://img.gamemonetize.com/3o0sfpaj8jbnxdotbci4vdmu9e73sl1w/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
     "title": "Chicken Jockey hidden lava chicken",
     "url": "https://html5.gamemonetize.co/jr7f76hwsqbmkhp952da212wb0p8oa9q/",
     "icon": "https://img.gamemonetize.com/jr7f76hwsqbmkhp952da212wb0p8oa9q/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Meme Survivors: Backrooms",
-    "url": "https://html5.gamemonetize.co/lsgjtn2qs72zyeomar2xwtnixmjddq1d/",
-    "icon": "https://img.gamemonetize.com/lsgjtn2qs72zyeomar2xwtnixmjddq1d/512x384.jpg",
     "genre": "Arcade",
     "newest": true
   },
@@ -34969,20 +35214,6 @@
     "url": "https://html5.gamemonetize.co/hq54zop5rfprmzpl976kt0ldqr2ikkao/",
     "icon": "https://img.gamemonetize.com/hq54zop5rfprmzpl976kt0ldqr2ikkao/512x384.jpg",
     "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Mad Car Drive Future Racing",
-    "url": "https://html5.gamemonetize.co/by7xqtmizsrctwklvb5kkxc797ho45v0/",
-    "icon": "https://img.gamemonetize.com/by7xqtmizsrctwklvb5kkxc797ho45v0/512x384.jpg",
-    "genre": "Action",
-    "newest": true
-  },
-  {
-    "title": "StepHigh",
-    "url": "https://html5.gamemonetize.co/4rzdnu6k4t5q492brkzlo4j7zq2tgg9y/",
-    "icon": "https://img.gamemonetize.com/4rzdnu6k4t5q492brkzlo4j7zq2tgg9y/512x384.jpg",
-    "genre": "Arcade",
     "newest": true
   },
   {
@@ -42140,262 +42371,38 @@
     "newest": true
   },
   {
-    "title": "Mart Puzzle Box Cat",
-    "url": "https://html5.gamemonetize.co/xftd805d34joa2pwlwg0jxp23qof1ncn/",
-    "icon": "https://img.gamemonetize.com/xftd805d34joa2pwlwg0jxp23qof1ncn/512x384.jpg",
-    "genre": "Puzzles",
+    "title": "Ramp Bus Stunt Simulator",
+    "url": "https://html5.gamemonetize.co/kt0h2atqrt5kejjevpi97ph6ckg0tw9g/",
+    "icon": "https://img.gamemonetize.com/kt0h2atqrt5kejjevpi97ph6ckg0tw9g/512x384.jpg",
+    "genre": "Action",
     "newest": true
   },
   {
-    "title": "Jingled Pieces",
-    "url": "https://html5.gamemonetize.co/4e7zaa114vla3e0jsuxv9pkhqtvvcl85/",
-    "icon": "https://img.gamemonetize.com/4e7zaa114vla3e0jsuxv9pkhqtvvcl85/512x384.jpg",
-    "genre": "Puzzles",
+    "title": "Police Driving Vehicles Simulator",
+    "url": "https://html5.gamemonetize.co/dlzzk0ad8o64dwc19xt9052d8l8ltssy/",
+    "icon": "https://img.gamemonetize.com/dlzzk0ad8o64dwc19xt9052d8l8ltssy/512x384.jpg",
+    "genre": "Action",
     "newest": true
   },
   {
-    "title": "FNAF Coloring Book",
-    "url": "https://html5.gamemonetize.co/t2rzo901yf01mgtp3ygh45p3pjwnkmjf/",
-    "icon": "https://img.gamemonetize.com/t2rzo901yf01mgtp3ygh45p3pjwnkmjf/512x384.jpg",
-    "genre": "Hypercasual",
+    "title": "Offroad Jeep Hills Driving",
+    "url": "https://html5.gamemonetize.co/zwg8qrlmqd5hnbd39kgftqa3lm6htdgp/",
+    "icon": "https://img.gamemonetize.com/zwg8qrlmqd5hnbd39kgftqa3lm6htdgp/512x384.jpg",
+    "genre": "Action",
     "newest": true
   },
   {
-    "title": "Sprunki Drift Multiplayer",
-    "url": "https://html5.gamemonetize.co/c8p1307f1u9vsd1njv8qswqfomtayqgl/",
-    "icon": "https://img.gamemonetize.com/c8p1307f1u9vsd1njv8qswqfomtayqgl/512x384.jpg",
-    "genre": "Racing",
+    "title": "Realistic Monster Truck Offroad Simulator",
+    "url": "https://html5.gamemonetize.co/oyql8cwsas24prq2plynllt9trjs0tga/",
+    "icon": "https://img.gamemonetize.com/oyql8cwsas24prq2plynllt9trjs0tga/512x384.jpg",
+    "genre": "Action",
     "newest": true
   },
   {
-    "title": "Squid Sprunki Game 2",
-    "url": "https://html5.gamemonetize.co/1m1vf4hbo6z8zj6r2anj1wlkf675cul7/",
-    "icon": "https://img.gamemonetize.com/1m1vf4hbo6z8zj6r2anj1wlkf675cul7/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Bottle Avenger Royale",
-    "url": "https://html5.gamemonetize.co/xjr31mcvx0827ppslyqbiwp8pym1qlso/",
-    "icon": "https://img.gamemonetize.com/xjr31mcvx0827ppslyqbiwp8pym1qlso/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Eat To Evolve 2",
-    "url": "https://html5.gamemonetize.co/70t2t73wvxbnkyz0ul2wlmpp5tk5lkwi/",
-    "icon": "https://img.gamemonetize.com/70t2t73wvxbnkyz0ul2wlmpp5tk5lkwi/512x384.jpg",
-    "genre": "Adventure",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Jump Challenge",
-    "url": "https://html5.gamemonetize.co/hmt8navouplf70i3w4typzhc1zr2wi3l/",
-    "icon": "https://img.gamemonetize.com/hmt8navouplf70i3w4typzhc1zr2wi3l/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Hello Kitty Christmas Puzzle: Festive Holiday",
-    "url": "https://html5.gamemonetize.co/m5xky6pynu55yyvkjwnhj8ylqxk699fe/",
-    "icon": "https://img.gamemonetize.com/m5xky6pynu55yyvkjwnhj8ylqxk699fe/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Christmas Truck Run: Festive Endless Racing Fun",
-    "url": "https://html5.gamemonetize.co/xxmk4q7qgcurczf70yo9s3yeb5ll96zl/",
-    "icon": "https://img.gamemonetize.com/xxmk4q7qgcurczf70yo9s3yeb5ll96zl/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Santa: The Magic of Tree Decorating",
-    "url": "https://html5.gamemonetize.co/ao0fdvi0iud8vcnmtsz6m7b3vj6ph652/",
-    "icon": "https://img.gamemonetize.com/ao0fdvi0iud8vcnmtsz6m7b3vj6ph652/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Minecraft Christmas Jigsaw: Festive Pixel Art Fun ",
-    "url": "https://html5.gamemonetize.co/d3b9uun1keiulyyeocis117wpgr0r9g4/",
-    "icon": "https://img.gamemonetize.com/d3b9uun1keiulyyeocis117wpgr0r9g4/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Drive Ahead Sports",
-    "url": "https://html5.gamemonetize.co/w9r10xj16ki396ug6ug7pdppe9ro0d3e/",
-    "icon": "https://img.gamemonetize.com/w9r10xj16ki396ug6ug7pdppe9ro0d3e/512x384.jpg",
-    "genre": "Sports",
-    "newest": true
-  },
-  {
-    "title": "Black Pink Christmas Concert",
-    "url": "https://html5.gamemonetize.co/wf8ieyvzq5wvimz6rb2ee74gizm0bjea/",
-    "icon": "https://img.gamemonetize.com/wf8ieyvzq5wvimz6rb2ee74gizm0bjea/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Baby Taylor New Born Story",
-    "url": "https://html5.gamemonetize.co/ez5f5suwr9pxkrn7bb3wcjwbzb8mz5qo/",
-    "icon": "https://img.gamemonetize.com/ez5f5suwr9pxkrn7bb3wcjwbzb8mz5qo/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Escape Room Mystery Key",
-    "url": "https://html5.gamemonetize.co/5faziotsjyo39mnhqcf9isce2bdpaabo/",
-    "icon": "https://img.gamemonetize.com/5faziotsjyo39mnhqcf9isce2bdpaabo/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Talking Santa Claus",
-    "url": "https://html5.gamemonetize.co/nnst3akvhwqn15l9dc36mofnbzfbt6js/",
-    "icon": "https://img.gamemonetize.com/nnst3akvhwqn15l9dc36mofnbzfbt6js/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Idle Hatchimals Eggs",
-    "url": "https://html5.gamemonetize.co/sgxxdpzn7wz71ahq6mk8t85i5v0m7tez/",
-    "icon": "https://img.gamemonetize.com/sgxxdpzn7wz71ahq6mk8t85i5v0m7tez/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "MakeOver Salon",
-    "url": "https://html5.gamemonetize.co/wfevihhelndkklp941rx7uysx2yicqzk/",
-    "icon": "https://img.gamemonetize.com/wfevihhelndkklp941rx7uysx2yicqzk/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Theft Auto 2025",
-    "url": "https://html5.gamemonetize.co/c9ie6hqaolwvty4mucn55mo80foldzgf/",
-    "icon": "https://img.gamemonetize.com/c9ie6hqaolwvty4mucn55mo80foldzgf/512x384.jpg",
-    "genre": "Adventure",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Gangster Mafia",
-    "url": "https://html5.gamemonetize.co/1vt26jr3umykqy3puvjfo65116uue6em/",
-    "icon": "https://img.gamemonetize.com/1vt26jr3umykqy3puvjfo65116uue6em/512x384.jpg",
-    "genre": "Shooting",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Incredibox",
-    "url": "https://html5.gamemonetize.co/ii4v4rtezg088dchuangrjuklv5jxbo9/",
-    "icon": "https://img.gamemonetize.com/ii4v4rtezg088dchuangrjuklv5jxbo9/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Drift Racing Multiplayer",
-    "url": "https://html5.gamemonetize.co/m1gavcyrqp240savemtji9y81b0scrth/",
-    "icon": "https://img.gamemonetize.com/m1gavcyrqp240savemtji9y81b0scrth/512x384.jpg",
-    "genre": "Racing",
-    "newest": true
-  },
-  {
-    "title": "Shape Transform Shifting Rush",
-    "url": "https://html5.gamemonetize.co/66xr4mtstd58pvnyubwewdadcn5lms7n/",
-    "icon": "https://img.gamemonetize.com/66xr4mtstd58pvnyubwewdadcn5lms7n/512x384.jpg",
-    "genre": "Racing",
-    "newest": true
-  },
-  {
-    "title": "Zombie Christmas Jigsaw: Holiday Fun 4 Horror Fans",
-    "url": "https://html5.gamemonetize.co/cf9tt80o0xq39vze0gmrlsgem7q29wch/",
-    "icon": "https://img.gamemonetize.com/cf9tt80o0xq39vze0gmrlsgem7q29wch/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Emoji Blush",
-    "url": "https://html5.gamemonetize.co/7x9ya8yg6m2kn9w7xkyii5oo0w7fqqrb/",
-    "icon": "https://img.gamemonetize.com/7x9ya8yg6m2kn9w7xkyii5oo0w7fqqrb/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Solve and Play",
-    "url": "https://html5.gamemonetize.co/uzwjxqalwpzpt2rgrdp1a1k5g2q61cvm/",
-    "icon": "https://img.gamemonetize.com/uzwjxqalwpzpt2rgrdp1a1k5g2q61cvm/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Jolly Jumble",
-    "url": "https://html5.gamemonetize.co/snpoqzo99hlkm10o77cxogrokam10nz0/",
-    "icon": "https://img.gamemonetize.com/snpoqzo99hlkm10o77cxogrokam10nz0/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Memory Card Match",
-    "url": "https://html5.gamemonetize.co/ymgg28zbc635e5dgw11yv7huzy6p7t6p/",
-    "icon": "https://img.gamemonetize.com/ymgg28zbc635e5dgw11yv7huzy6p7t6p/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Hippo Japanese Cooking Party",
-    "url": "https://html5.gamemonetize.co/8t817gkwzoag0bcz8tc5c1uxi9wuhml5/",
-    "icon": "https://img.gamemonetize.com/8t817gkwzoag0bcz8tc5c1uxi9wuhml5/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Magic Mermaid Salon",
-    "url": "https://html5.gamemonetize.co/2xqyu00yr6l0djdnstsly3b6hqo1e2ay/",
-    "icon": "https://img.gamemonetize.com/2xqyu00yr6l0djdnstsly3b6hqo1e2ay/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Nutcracker New Years Adventures",
-    "url": "https://html5.gamemonetize.co/dh1hgwbe6zn2m30w34n9n131yj7jcgvr/",
-    "icon": "https://img.gamemonetize.com/dh1hgwbe6zn2m30w34n9n131yj7jcgvr/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Toddler Baby Phone",
-    "url": "https://html5.gamemonetize.co/l1ebwf76jffgm1hsrgkzve1tydb73xj8/",
-    "icon": "https://img.gamemonetize.com/l1ebwf76jffgm1hsrgkzve1tydb73xj8/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Sweet Dolls Mermaid Princess",
-    "url": "https://html5.gamemonetize.co/0du49lp1g248zrrik250flasgk9qrohx/",
-    "icon": "https://img.gamemonetize.com/0du49lp1g248zrrik250flasgk9qrohx/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Horror Minecraft Partytime",
-    "url": "https://html5.gamemonetize.co/038aejszc2ni0o38yb5anhwxj531eb7r/",
-    "icon": "https://img.gamemonetize.com/038aejszc2ni0o38yb5anhwxj531eb7r/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "SPRUNKI ESCAPE 3D",
-    "url": "https://html5.gamemonetize.co/4smrtwpkxaisb3cywlk7nw583013pmu1/",
-    "icon": "https://img.gamemonetize.com/4smrtwpkxaisb3cywlk7nw583013pmu1/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Brain Game Battery Color Sort Puzzle",
-    "url": "https://html5.gamemonetize.co/3b3xkthbrw6p09xea5qrjr0zxkr9b0gc/",
-    "icon": "https://img.gamemonetize.com/3b3xkthbrw6p09xea5qrjr0zxkr9b0gc/512x384.jpg",
-    "genre": "Puzzles",
+    "title": "Mad Car Drive Future Racing",
+    "url": "https://html5.gamemonetize.co/by7xqtmizsrctwklvb5kkxc797ho45v0/",
+    "icon": "https://img.gamemonetize.com/by7xqtmizsrctwklvb5kkxc797ho45v0/512x384.jpg",
+    "genre": "Action",
     "newest": true
   },
   {
@@ -50050,6 +50057,20 @@
     "newest": true
   },
   {
+    "title": "LetsRun",
+    "url": "https://html5.gamemonetize.co/9nb220nkmszhkr1glvukhs88vmtey0zg/",
+    "icon": "https://img.gamemonetize.com/9nb220nkmszhkr1glvukhs88vmtey0zg/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "SuperBounce",
+    "url": "https://html5.gamemonetize.co/oouca43ln3kkoow0xb5neoqxxez7tj3t/",
+    "icon": "https://img.gamemonetize.com/oouca43ln3kkoow0xb5neoqxxez7tj3t/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
     "title": "BoomRocket",
     "url": "https://html5.gamemonetize.co/0pji14ijmlrhpfiu1bol6c5b05x04t7a/",
     "icon": "https://img.gamemonetize.com/0pji14ijmlrhpfiu1bol6c5b05x04t7a/512x384.jpg",
@@ -50179,6 +50200,27 @@
     "title": "Demolition Derby Car 3d ",
     "url": "https://html5.gamemonetize.co/qxf5uqm30nftc1zt6ergqy4t1z87x5wj/",
     "icon": "https://img.gamemonetize.com/qxf5uqm30nftc1zt6ergqy4t1z87x5wj/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Sprunki Drift Multiplayer",
+    "url": "https://html5.gamemonetize.co/c8p1307f1u9vsd1njv8qswqfomtayqgl/",
+    "icon": "https://img.gamemonetize.com/c8p1307f1u9vsd1njv8qswqfomtayqgl/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Drift Racing Multiplayer",
+    "url": "https://html5.gamemonetize.co/m1gavcyrqp240savemtji9y81b0scrth/",
+    "icon": "https://img.gamemonetize.com/m1gavcyrqp240savemtji9y81b0scrth/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Shape Transform Shifting Rush",
+    "url": "https://html5.gamemonetize.co/66xr4mtstd58pvnyubwewdadcn5lms7n/",
+    "icon": "https://img.gamemonetize.com/66xr4mtstd58pvnyubwewdadcn5lms7n/512x384.jpg",
     "genre": "Racing",
     "newest": true
   },
@@ -66129,6 +66171,41 @@
     "newest": true
   },
   {
+    "title": "Sketer Bear Jump",
+    "url": "https://html5.gamemonetize.co/pv2g4qa46woash2vlwhoi6aalqa9ayjk/",
+    "icon": "https://img.gamemonetize.com/pv2g4qa46woash2vlwhoi6aalqa9ayjk/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Stone Sheet Shears",
+    "url": "https://html5.gamemonetize.co/qgcgsh667058s3w49a8dcsjqw2p8euf2/",
+    "icon": "https://img.gamemonetize.com/qgcgsh667058s3w49a8dcsjqw2p8euf2/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Galaxy Brick Breaker",
+    "url": "https://html5.gamemonetize.co/py3zv9ry8am8vezvg2od9cfk9uzoe94n/",
+    "icon": "https://img.gamemonetize.com/py3zv9ry8am8vezvg2od9cfk9uzoe94n/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Meme Survivors: Backrooms",
+    "url": "https://html5.gamemonetize.co/lsgjtn2qs72zyeomar2xwtnixmjddq1d/",
+    "icon": "https://img.gamemonetize.com/lsgjtn2qs72zyeomar2xwtnixmjddq1d/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "StepHigh",
+    "url": "https://html5.gamemonetize.co/4rzdnu6k4t5q492brkzlo4j7zq2tgg9y/",
+    "icon": "https://img.gamemonetize.com/4rzdnu6k4t5q492brkzlo4j7zq2tgg9y/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
     "title": "My Memory Boost",
     "url": "https://html5.gamemonetize.co/ui49kbpjgcgh4ihlnydj81sk45iv7j1e/",
     "icon": "https://img.gamemonetize.com/ui49kbpjgcgh4ihlnydj81sk45iv7j1e/512x384.jpg",
@@ -66381,9 +66458,37 @@
     "newest": true
   },
   {
+    "title": "Bottle Avenger Royale",
+    "url": "https://html5.gamemonetize.co/xjr31mcvx0827ppslyqbiwp8pym1qlso/",
+    "icon": "https://img.gamemonetize.com/xjr31mcvx0827ppslyqbiwp8pym1qlso/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Sprunki Jump Challenge",
+    "url": "https://html5.gamemonetize.co/hmt8navouplf70i3w4typzhc1zr2wi3l/",
+    "icon": "https://img.gamemonetize.com/hmt8navouplf70i3w4typzhc1zr2wi3l/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
     "title": "Sprunki Backroom Terrors Skibidi Toilet",
     "url": "https://html5.gamemonetize.co/59226sntevx96lz5odxzb8ged6isk8pn/",
     "icon": "https://img.gamemonetize.com/59226sntevx96lz5odxzb8ged6isk8pn/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Christmas Truck Run: Festive Endless Racing Fun",
+    "url": "https://html5.gamemonetize.co/xxmk4q7qgcurczf70yo9s3yeb5ll96zl/",
+    "icon": "https://img.gamemonetize.com/xxmk4q7qgcurczf70yo9s3yeb5ll96zl/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Horror Minecraft Partytime",
+    "url": "https://html5.gamemonetize.co/038aejszc2ni0o38yb5anhwxj531eb7r/",
+    "icon": "https://img.gamemonetize.com/038aejszc2ni0o38yb5anhwxj531eb7r/512x384.jpg",
     "genre": "Arcade",
     "newest": true
   },
@@ -95312,20 +95417,6 @@
     "newest": true
   },
   {
-    "title": "Flying Easter Bunny",
-    "url": "https://html5.gamemonetize.co/a8rpyrejy84os2fh6f0w8dmkgl01h34s/",
-    "icon": "https://img.gamemonetize.com/a8rpyrejy84os2fh6f0w8dmkgl01h34s/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "RedBoy and BlueGirl",
-    "url": "https://html5.gamemonetize.co/dtzfne60s2a6so3csew9x2t9dby1v9h9/",
-    "icon": "https://img.gamemonetize.com/dtzfne60s2a6so3csew9x2t9dby1v9h9/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
     "title": "SpongeBob Jumping Adventure",
     "url": "https://html5.gamemonetize.co/w1vd53jqftippq91x7435ikej6mw8jf5/",
     "icon": "https://img.gamemonetize.com/w1vd53jqftippq91x7435ikej6mw8jf5/512x384.jpg",
@@ -96103,6 +96194,13 @@
     "newest": true
   },
   {
+    "title": "BigHead",
+    "url": "https://html5.gamemonetize.co/m4gogzmvxhqk5tih1b17uz79h7veouij/",
+    "icon": "https://img.gamemonetize.com/m4gogzmvxhqk5tih1b17uz79h7veouij/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
     "title": "Chicken Jockey Tung Tung Sahur Fight",
     "url": "https://html5.gamemonetize.co/yqqs9m2b0siqkws56glxhf4erf6097ec/",
     "icon": "https://img.gamemonetize.com/yqqs9m2b0siqkws56glxhf4erf6097ec/512x384.jpg",
@@ -96246,6 +96344,20 @@
     "title": "Sprunki Murdered Incredibox",
     "url": "https://html5.gamemonetize.co/o3h4zygmu802lz4tngxe8xbx8t1y5i9x/",
     "icon": "https://img.gamemonetize.com/o3h4zygmu802lz4tngxe8xbx8t1y5i9x/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Eat To Evolve 2",
+    "url": "https://html5.gamemonetize.co/70t2t73wvxbnkyz0ul2wlmpp5tk5lkwi/",
+    "icon": "https://img.gamemonetize.com/70t2t73wvxbnkyz0ul2wlmpp5tk5lkwi/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Sprunki Theft Auto 2025",
+    "url": "https://html5.gamemonetize.co/c9ie6hqaolwvty4mucn55mo80foldzgf/",
+    "icon": "https://img.gamemonetize.com/c9ie6hqaolwvty4mucn55mo80foldzgf/512x384.jpg",
     "genre": "Adventure",
     "newest": true
   },
@@ -110397,6 +110509,13 @@
     "newest": true
   },
   {
+    "title": "Drive Ahead Sports",
+    "url": "https://html5.gamemonetize.co/w9r10xj16ki396ug6ug7pdppe9ro0d3e/",
+    "icon": "https://img.gamemonetize.com/w9r10xj16ki396ug6ug7pdppe9ro0d3e/512x384.jpg",
+    "genre": "Sports",
+    "newest": true
+  },
+  {
     "title": "Xmas Plinkio",
     "url": "https://html5.gamemonetize.co/rjofcei81c1r61653868olqnbwlzub1a/",
     "icon": "https://img.gamemonetize.com/rjofcei81c1r61653868olqnbwlzub1a/512x384.jpg",
@@ -117390,6 +117509,20 @@
     "newest": true
   },
   {
+    "title": "Pastry Pop Blast   Bubble Shooter",
+    "url": "https://html5.gamemonetize.co/w9euon0rmteaatp9nh7do14cfkyws0mr/",
+    "icon": "https://img.gamemonetize.com/w9euon0rmteaatp9nh7do14cfkyws0mr/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "FlipTheGun",
+    "url": "https://html5.gamemonetize.co/z22yvqrpc17cmoy7pisqv0ac1pdldhit/",
+    "icon": "https://img.gamemonetize.com/z22yvqrpc17cmoy7pisqv0ac1pdldhit/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
     "title": "Fire Ring",
     "url": "https://html5.gamemonetize.co/lqw68u7gzk1pn7dpst8a08ta9rhai7k1/",
     "icon": "https://img.gamemonetize.com/lqw68u7gzk1pn7dpst8a08ta9rhai7k1/512x384.jpg",
@@ -117540,6 +117673,13 @@
     "title": "Sprunki Island Survival Shooting",
     "url": "https://html5.gamemonetize.co/7liinqcjnowez1fprit93jaisys36v9c/",
     "icon": "https://img.gamemonetize.com/7liinqcjnowez1fprit93jaisys36v9c/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Sprunki Gangster Mafia",
+    "url": "https://html5.gamemonetize.co/1vt26jr3umykqy3puvjfo65116uue6em/",
+    "icon": "https://img.gamemonetize.com/1vt26jr3umykqy3puvjfo65116uue6em/512x384.jpg",
     "genre": "Shooting",
     "newest": true
   },
