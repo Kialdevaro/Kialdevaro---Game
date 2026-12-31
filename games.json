@@ -1,5 +1,362 @@
 [
   {
+    "title": "Wake Thief",
+    "url": "https://html5.gamemonetize.co/i0wl90ipmim9dygam7mk51jx63h9kxh8/",
+    "icon": "https://img.gamemonetize.com/i0wl90ipmim9dygam7mk51jx63h9kxh8/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Wasteland Rush 3D",
+    "url": "https://html5.gamemonetize.co/2mh7cfwugo5myae3ys1b2pbcf3oby0zs/",
+    "icon": "https://img.gamemonetize.com/2mh7cfwugo5myae3ys1b2pbcf3oby0zs/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Scrap Kings: Demolition Derby",
+    "url": "https://html5.gamemonetize.co/bk1tdsr0wv05pusfmjmt8q1mvo6agt2q/",
+    "icon": "https://img.gamemonetize.com/bk1tdsr0wv05pusfmjmt8q1mvo6agt2q/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "CARGO PEAKS: Mountain Delivery",
+    "url": "https://html5.gamemonetize.co/xxn4dggwxu2ep9fe2mp75bomly4ci5ip/",
+    "icon": "https://img.gamemonetize.com/xxn4dggwxu2ep9fe2mp75bomly4ci5ip/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "SUV City Drive 3D",
+    "url": "https://html5.gamemonetize.co/exscz4vbccq8iu3nb5957he621ico0mm/",
+    "icon": "https://img.gamemonetize.com/exscz4vbccq8iu3nb5957he621ico0mm/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Horror Bus: Night Route 20",
+    "url": "https://html5.gamemonetize.co/x42mpv0bmlncmaabr3g4g7v9id7fz5y1/",
+    "icon": "https://img.gamemonetize.com/x42mpv0bmlncmaabr3g4g7v9id7fz5y1/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Kurojishi the Black Lion",
+    "url": "https://html5.gamemonetize.co/rargvx9fraoqvxbhy7tfan40katvutei/",
+    "icon": "https://img.gamemonetize.com/rargvx9fraoqvxbhy7tfan40katvutei/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "MUDHOUND",
+    "url": "https://html5.gamemonetize.co/ng4nyac1i9nkojpx67cbec5d7cbpxyem/",
+    "icon": "https://img.gamemonetize.com/ng4nyac1i9nkojpx67cbec5d7cbpxyem/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "shiper empire 3d",
+    "url": "https://html5.gamemonetize.co/8yp8q3rsys7vc6slgc6kvmg6o1cbp9gt/",
+    "icon": "https://img.gamemonetize.com/8yp8q3rsys7vc6slgc6kvmg6o1cbp9gt/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Plane Bullet Dodge",
+    "url": "https://html5.gamemonetize.co/u4v5gacg5gfn47pkqieiv8uo6eg5griq/",
+    "icon": "https://img.gamemonetize.com/u4v5gacg5gfn47pkqieiv8uo6eg5griq/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Snapnado",
+    "url": "https://html5.gamemonetize.co/ai7napq9hif3b6p4agxj0r41ygrkvt7q/",
+    "icon": "https://img.gamemonetize.com/ai7napq9hif3b6p4agxj0r41ygrkvt7q/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Velvet Runway: Dress Up Game",
+    "url": "https://html5.gamemonetize.co/iv9dqjyrs6hf0sds78chnq1spopj9ica/",
+    "icon": "https://img.gamemonetize.com/iv9dqjyrs6hf0sds78chnq1spopj9ica/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Wrong Way Chicken",
+    "url": "https://html5.gamemonetize.co/80ifm5ncxo3f30qn2uzgz538f1eggbgo/",
+    "icon": "https://img.gamemonetize.com/80ifm5ncxo3f30qn2uzgz538f1eggbgo/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Offroading Truck Jeep Game",
+    "url": "https://html5.gamemonetize.co/wj5jm56rc6f6e6uxjjezxuxvn865aip6/",
+    "icon": "https://img.gamemonetize.com/wj5jm56rc6f6e6uxjjezxuxvn865aip6/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Mount Washmore",
+    "url": "https://html5.gamemonetize.co/rynmnn3vd36j4p8rvorlrdq77ugkxdbb/",
+    "icon": "https://img.gamemonetize.com/rynmnn3vd36j4p8rvorlrdq77ugkxdbb/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Dune Courier",
+    "url": "https://html5.gamemonetize.co/0zwobxq27sv5c1dkkl9giztessqy8a81/",
+    "icon": "https://img.gamemonetize.com/0zwobxq27sv5c1dkkl9giztessqy8a81/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Nimbun Marble Run",
+    "url": "https://html5.gamemonetize.co/furwq7f299nh80e36rdbizfylcz0zofk/",
+    "icon": "https://img.gamemonetize.com/furwq7f299nh80e36rdbizfylcz0zofk/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Bubu Hop: Splash Peaks",
+    "url": "https://html5.gamemonetize.co/ovbhkz55mprqseq58i1rbu2o914quieu/",
+    "icon": "https://img.gamemonetize.com/ovbhkz55mprqseq58i1rbu2o914quieu/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Sky Parking 3D",
+    "url": "https://html5.gamemonetize.co/9z00yws0n7i5cbff4k3atwn9sdgeujx3/",
+    "icon": "https://img.gamemonetize.com/9z00yws0n7i5cbff4k3atwn9sdgeujx3/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Jet Hero X",
+    "url": "https://html5.gamemonetize.co/hfh8vtiivizw0mjm3qxtkrfqs4kxpwcb/",
+    "icon": "https://img.gamemonetize.com/hfh8vtiivizw0mjm3qxtkrfqs4kxpwcb/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "DOOR BLOX (Update) ",
+    "url": "https://html5.gamemonetize.co/fq8crw5ljv304irzz7uln1wsstps3xv5/",
+    "icon": "https://img.gamemonetize.com/fq8crw5ljv304irzz7uln1wsstps3xv5/512x384.jpg",
+    "genre": "Action",
+    "newest": true
+  },
+  {
+    "title": "Nitro Brawl",
+    "url": "https://html5.gamemonetize.co/hkcbyxzloxtarjrxovebnl9miby3ice9/",
+    "icon": "https://img.gamemonetize.com/hkcbyxzloxtarjrxovebnl9miby3ice9/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Convoy Breaker",
+    "url": "https://html5.gamemonetize.co/3t8fcrx8yqi2t27vguzowbq55e9f2lmc/",
+    "icon": "https://img.gamemonetize.com/3t8fcrx8yqi2t27vguzowbq55e9f2lmc/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Penguins &amp;amp; Pillows",
+    "url": "https://html5.gamemonetize.co/0809mbbgs9u8lkfc013334f7tuaf4kyt/",
+    "icon": "https://img.gamemonetize.com/0809mbbgs9u8lkfc013334f7tuaf4kyt/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Bus Bay",
+    "url": "https://html5.gamemonetize.co/f4d8ingfclr64a3v9sl5e2ekhb1n6wsf/",
+    "icon": "https://img.gamemonetize.com/f4d8ingfclr64a3v9sl5e2ekhb1n6wsf/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Agent Penguins",
+    "url": "https://html5.gamemonetize.co/d25w8w6w3vdtmeftmqyn9hknxs9c2zt7/",
+    "icon": "https://img.gamemonetize.com/d25w8w6w3vdtmeftmqyn9hknxs9c2zt7/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Demolition Contract",
+    "url": "https://html5.gamemonetize.co/90lo823mqj8bf2jv5uwj1k6van99qpk6/",
+    "icon": "https://img.gamemonetize.com/90lo823mqj8bf2jv5uwj1k6van99qpk6/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Whisker Heights",
+    "url": "https://html5.gamemonetize.co/u4ax8rj0cf1jwb7z4p62v8pemnzazt72/",
+    "icon": "https://img.gamemonetize.com/u4ax8rj0cf1jwb7z4p62v8pemnzazt72/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "LUMORA: Block Kingdoms",
+    "url": "https://html5.gamemonetize.co/rxpog0b64ymhcz5gl2kafm21ob65gl0y/",
+    "icon": "https://img.gamemonetize.com/rxpog0b64ymhcz5gl2kafm21ob65gl0y/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Wobbledish",
+    "url": "https://html5.gamemonetize.co/qk1yrx8bt7ri9d744h4nevd2iks0rmue/",
+    "icon": "https://img.gamemonetize.com/qk1yrx8bt7ri9d744h4nevd2iks0rmue/512x384.jpg",
+    "genre": "Multiplayer",
+    "newest": true
+  },
+  {
+    "title": "Khazana Rift",
+    "url": "https://html5.gamemonetize.co/t19gk2vdmhhui0s8esnu2qlvjqxzwax0/",
+    "icon": "https://img.gamemonetize.com/t19gk2vdmhhui0s8esnu2qlvjqxzwax0/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Dhundrah",
+    "url": "https://html5.gamemonetize.co/9cldxdldq9u9u6l8kmgst5vsp8xchu84/",
+    "icon": "https://img.gamemonetize.com/9cldxdldq9u9u6l8kmgst5vsp8xchu84/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Frosthook Drift Racing",
+    "url": "https://html5.gamemonetize.co/cp4cwdwvj18pop4ysqenoc4w2pqra3ko/",
+    "icon": "https://img.gamemonetize.com/cp4cwdwvj18pop4ysqenoc4w2pqra3ko/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Peachwhisk Table Tennis",
+    "url": "https://html5.gamemonetize.co/74oy47egg1r7m9yenpgl6l7s9bs2acyk/",
+    "icon": "https://img.gamemonetize.com/74oy47egg1r7m9yenpgl6l7s9bs2acyk/512x384.jpg",
+    "genre": "Sports",
+    "newest": true
+  },
+  {
+    "title": "Bell Run",
+    "url": "https://html5.gamemonetize.co/dj9erszryietijmat5cv5line7gc10wy/",
+    "icon": "https://img.gamemonetize.com/dj9erszryietijmat5cv5line7gc10wy/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "crushworks",
+    "url": "https://html5.gamemonetize.co/w9eowqlug3pq1fw1gg3bovplpuqbpru1/",
+    "icon": "https://img.gamemonetize.com/w9eowqlug3pq1fw1gg3bovplpuqbpru1/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "One Hit Salvage",
+    "url": "https://html5.gamemonetize.co/mlq45i5qdbklhola2xnjk73ex8uspyui/",
+    "icon": "https://img.gamemonetize.com/mlq45i5qdbklhola2xnjk73ex8uspyui/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Apex Tide Rally: Turbo Combat 3D",
+    "url": "https://html5.gamemonetize.co/h4s6nbijjkiwav76j6ejxnrpgygtka0t/",
+    "icon": "https://img.gamemonetize.com/h4s6nbijjkiwav76j6ejxnrpgygtka0t/512x384.jpg",
+    "genre": "Action",
+    "newest": true
+  },
+  {
+    "title": "Endless Defense",
+    "url": "https://html5.gamemonetize.co/pd6gvy6v6udlqq6tk8e5w3y878xlijkn/",
+    "icon": "https://img.gamemonetize.com/pd6gvy6v6udlqq6tk8e5w3y878xlijkn/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Clockmakers Maze",
+    "url": "https://html5.gamemonetize.co/p6jq2zn8bg9o4b8lk3zacahc5t9valre/",
+    "icon": "https://img.gamemonetize.com/p6jq2zn8bg9o4b8lk3zacahc5t9valre/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Reef Lens",
+    "url": "https://html5.gamemonetize.co/ikufjvsbcaj3xr2lfnz515lhth9w2hh4/",
+    "icon": "https://img.gamemonetize.com/ikufjvsbcaj3xr2lfnz515lhth9w2hh4/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Spatula Heights",
+    "url": "https://html5.gamemonetize.co/9gpo372es7t91i7juefkl0dudito35q3/",
+    "icon": "https://img.gamemonetize.com/9gpo372es7t91i7juefkl0dudito35q3/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Nitro Shark: Car Drift Racing",
+    "url": "https://html5.gamemonetize.co/jk0mw1mka1orqb1n5tugfj7v1c0uomzi/",
+    "icon": "https://img.gamemonetize.com/jk0mw1mka1orqb1n5tugfj7v1c0uomzi/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "CarVeyra: Open Roads",
+    "url": "https://html5.gamemonetize.co/tgapz7f0ujy61bfo40he7sd9as43vgrk/",
+    "icon": "https://img.gamemonetize.com/tgapz7f0ujy61bfo40he7sd9as43vgrk/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Blocky Treasure Hunt Simulator",
+    "url": "https://html5.gamemonetize.co/3j7adau7p7tgwcxvvirf16j61kr9dhnq/",
+    "icon": "https://img.gamemonetize.com/3j7adau7p7tgwcxvvirf16j61kr9dhnq/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Blocky Pizza Delivery Tycoon",
+    "url": "https://html5.gamemonetize.co/qndg0sc5cvwigvhndkk4rn9y23xu6lph/",
+    "icon": "https://img.gamemonetize.com/qndg0sc5cvwigvhndkk4rn9y23xu6lph/512x384.jpg",
+    "genre": "Hypercasual",
+    "newest": true
+  },
+  {
+    "title": "Blocky Racing Kart 3D",
+    "url": "https://html5.gamemonetize.co/mzhohkngn39nil5ui0jimhby38va0gss/",
+    "icon": "https://img.gamemonetize.com/mzhohkngn39nil5ui0jimhby38va0gss/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Claw Strike: Agent Powers",
+    "url": "https://html5.gamemonetize.co/9s42hasxjkqhruirsrdreg8nn2kzp0fx/",
+    "icon": "https://img.gamemonetize.com/9s42hasxjkqhruirsrdreg8nn2kzp0fx/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Lets Do It Santa 2",
+    "url": "https://html5.gamemonetize.co/nybkrzjdl9zb2h36jfkaquaiuo595yby/",
+    "icon": "https://img.gamemonetize.com/nybkrzjdl9zb2h36jfkaquaiuo595yby/512x384.jpg",
+    "genre": "Clicker",
+    "newest": true
+  },
+  {
+    "title": "My Little Phone 2",
+    "url": "https://html5.gamemonetize.co/q59ay29duzvt8n7udb036y2e3tal7rn7/",
+    "icon": "https://img.gamemonetize.com/q59ay29duzvt8n7udb036y2e3tal7rn7/512x384.jpg",
+    "genre": "Puzzles",
+    "newest": true
+  },
+  {
+    "title": "Wetline: 3D Racing Game &amp;amp; Open world",
+    "url": "https://html5.gamemonetize.co/c5lijkolt0zm9fxmjdkdev0qfh21eyx3/",
+    "icon": "https://img.gamemonetize.com/c5lijkolt0zm9fxmjdkdev0qfh21eyx3/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
     "title": "Car Eats Car: Alien Adventure ",
     "url": "https://html5.gamemonetize.co/8vm3x6vzdcxxfg5morws8a0a4ohg4oen/",
     "icon": "https://img.gamemonetize.com/8vm3x6vzdcxxfg5morws8a0a4ohg4oen/512x384.jpg",
@@ -34664,24 +35021,10 @@
     "newest": true
   },
   {
-    "title": "FRAGMENT",
-    "url": "https://html5.gamemonetize.co/bxj43j2b4om02pg3nzf11oqflng06wwu/",
-    "icon": "https://img.gamemonetize.com/bxj43j2b4om02pg3nzf11oqflng06wwu/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
     "title": "Billiard Diamond Challenge",
     "url": "https://html5.gamemonetize.co/bvbz9z2d98h60fav66kp0eabxi1jhrf0/",
     "icon": "https://img.gamemonetize.com/bvbz9z2d98h60fav66kp0eabxi1jhrf0/512x384.jpg",
     "genre": "Sports",
-    "newest": true
-  },
-  {
-    "title": "JellyMerge",
-    "url": "https://html5.gamemonetize.co/jnhinht5g9s2znqarxteta7bwa723c2m/",
-    "icon": "https://img.gamemonetize.com/jnhinht5g9s2znqarxteta7bwa723c2m/512x384.jpg",
-    "genre": "Puzzles",
     "newest": true
   },
   {
@@ -34713,13 +35056,6 @@
     "newest": true
   },
   {
-    "title": "Physics: Heat Temperatuie Quiz",
-    "url": "https://html5.gamemonetize.co/q06mhtqhtjgzoulq0zw55vs8uvfm2fkd/",
-    "icon": "https://img.gamemonetize.com/q06mhtqhtjgzoulq0zw55vs8uvfm2fkd/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
     "title": "HexaMatch",
     "url": "https://html5.gamemonetize.co/dogv5wgrkwxsq71uh8zuhrt7d0xf3u9s/",
     "icon": "https://img.gamemonetize.com/dogv5wgrkwxsq71uh8zuhrt7d0xf3u9s/512x384.jpg",
@@ -34734,24 +35070,10 @@
     "newest": true
   },
   {
-    "title": "Rocket Adventure",
-    "url": "https://html5.gamemonetize.co/882isa4b37an4ap1p7dv7akabupe7awf/",
-    "icon": "https://img.gamemonetize.com/882isa4b37an4ap1p7dv7akabupe7awf/512x384.jpg",
-    "genre": "Clicker",
-    "newest": true
-  },
-  {
     "title": "Mysterious elevator",
     "url": "https://html5.gamemonetize.co/fovn0q6vntn3c8adm8lsz17gszwguvw4/",
     "icon": "https://img.gamemonetize.com/fovn0q6vntn3c8adm8lsz17gszwguvw4/512x384.jpg",
     "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Maths for Standard II",
-    "url": "https://html5.gamemonetize.co/9lshvga0hkj67rv1hpxmssq4684ik2kw/",
-    "icon": "https://img.gamemonetize.com/9lshvga0hkj67rv1hpxmssq4684ik2kw/512x384.jpg",
-    "genre": "Hypercasual",
     "newest": true
   },
   {
@@ -34766,13 +35088,6 @@
     "url": "https://html5.gamemonetize.co/8sud2ncj514ukh808c0pfyrbiht9998z/",
     "icon": "https://img.gamemonetize.com/8sud2ncj514ukh808c0pfyrbiht9998z/512x384.jpg",
     "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Frog Adventure",
-    "url": "https://html5.gamemonetize.co/4rskvzksbpjd52lsalqeazyest2fpqdp/",
-    "icon": "https://img.gamemonetize.com/4rskvzksbpjd52lsalqeazyest2fpqdp/512x384.jpg",
-    "genre": "Arcade",
     "newest": true
   },
   {
@@ -34797,24 +35112,10 @@
     "newest": true
   },
   {
-    "title": "CutePanckake",
-    "url": "https://html5.gamemonetize.co/nzigd2vu6gapzj57ty5vzkclwaal7op3/",
-    "icon": "https://img.gamemonetize.com/nzigd2vu6gapzj57ty5vzkclwaal7op3/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
     "title": "3D Tower Defense",
     "url": "https://html5.gamemonetize.co/14dmjhvrz1a49o8mzkbm7ztup4ocbr2u/",
     "icon": "https://img.gamemonetize.com/14dmjhvrz1a49o8mzkbm7ztup4ocbr2u/512x384.jpg",
     "genre": "Action",
-    "newest": true
-  },
-  {
-    "title": "Basic Physics Single Choice",
-    "url": "https://html5.gamemonetize.co/9i02rpc309q7yj95vpttlhruabr2aag1/",
-    "icon": "https://img.gamemonetize.com/9i02rpc309q7yj95vpttlhruabr2aag1/512x384.jpg",
-    "genre": "Hypercasual",
     "newest": true
   },
   {
@@ -34867,20 +35168,6 @@
     "newest": true
   },
   {
-    "title": "Basic Economics Multiple choice",
-    "url": "https://html5.gamemonetize.co/tttzp6eq2dhs0qk33j1uw3pq26fp7xp7/",
-    "icon": "https://img.gamemonetize.com/tttzp6eq2dhs0qk33j1uw3pq26fp7xp7/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Maths for Standard V",
-    "url": "https://html5.gamemonetize.co/dy7n5ruc8l4whfv0d1dng13uchr2ctce/",
-    "icon": "https://img.gamemonetize.com/dy7n5ruc8l4whfv0d1dng13uchr2ctce/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
     "title": "Hill Racer 2D",
     "url": "https://html5.gamemonetize.co/9608ky3vismjiwrg1axdutxkoqti9w6d/",
     "icon": "https://img.gamemonetize.com/9608ky3vismjiwrg1axdutxkoqti9w6d/512x384.jpg",
@@ -34902,27 +35189,6 @@
     "newest": true
   },
   {
-    "title": "Labubu Shooter",
-    "url": "https://html5.gamemonetize.co/klzoqsmeofr7ylbhwhbwy9znj3n4ucsw/",
-    "icon": "https://img.gamemonetize.com/klzoqsmeofr7ylbhwhbwy9znj3n4ucsw/512x384.jpg",
-    "genre": "Shooting",
-    "newest": true
-  },
-  {
-    "title": "LiftBreak",
-    "url": "https://html5.gamemonetize.co/1km05cdq3j7zxyhsmed5jx4mfj8gwq64/",
-    "icon": "https://img.gamemonetize.com/1km05cdq3j7zxyhsmed5jx4mfj8gwq64/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Simple Flappy Ball",
-    "url": "https://html5.gamemonetize.co/rcha84n0dg1pfi1kq0gibx5ro8s35xf2/",
-    "icon": "https://img.gamemonetize.com/rcha84n0dg1pfi1kq0gibx5ro8s35xf2/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
     "title": "Sudoku Vault",
     "url": "https://html5.gamemonetize.co/nb0q7eulslp9pr3tya11bssnkbwcm1kg/",
     "icon": "https://img.gamemonetize.com/nb0q7eulslp9pr3tya11bssnkbwcm1kg/512x384.jpg",
@@ -34934,27 +35200,6 @@
     "url": "https://html5.gamemonetize.co/tarwiqehtxcf9u727r5xshj7bk43o6lu/",
     "icon": "https://img.gamemonetize.com/tarwiqehtxcf9u727r5xshj7bk43o6lu/512x384.jpg",
     "genre": "Shooting",
-    "newest": true
-  },
-  {
-    "title": "Arrow Survival: 15 Seconds",
-    "url": "https://html5.gamemonetize.co/oqyu2giimhs2eegfvn1wd9xo5p862dpz/",
-    "icon": "https://img.gamemonetize.com/oqyu2giimhs2eegfvn1wd9xo5p862dpz/512x384.jpg",
-    "genre": "Shooting",
-    "newest": true
-  },
-  {
-    "title": "Sky Bus Mega Ramp Drive",
-    "url": "https://html5.gamemonetize.co/a02km4qyipo77qsylzqktgxlm2sia2tf/",
-    "icon": "https://img.gamemonetize.com/a02km4qyipo77qsylzqktgxlm2sia2tf/512x384.jpg",
-    "genre": "Racing",
-    "newest": true
-  },
-  {
-    "title": "CuteSlicesBall",
-    "url": "https://html5.gamemonetize.co/6nclv6w89nvzotvfsoc3gziz76bjop1a/",
-    "icon": "https://img.gamemonetize.com/6nclv6w89nvzotvfsoc3gziz76bjop1a/512x384.jpg",
-    "genre": "Puzzles",
     "newest": true
   },
   {
@@ -34983,13 +35228,6 @@
     "url": "https://html5.gamemonetize.co/wtmy1hk5nob7j0znq0ypwoz9tricgilg/",
     "icon": "https://img.gamemonetize.com/wtmy1hk5nob7j0znq0ypwoz9tricgilg/512x384.jpg",
     "genre": "Racing",
-    "newest": true
-  },
-  {
-    "title": "Pixel Wings",
-    "url": "https://html5.gamemonetize.co/64exbye6je3ruqutnkml53j69649y9o6/",
-    "icon": "https://img.gamemonetize.com/64exbye6je3ruqutnkml53j69649y9o6/512x384.jpg",
-    "genre": "Shooting",
     "newest": true
   },
   {
@@ -41640,335 +41878,6 @@
     "url": "https://html5.gamemonetize.co/y5wrz49xk5c5a7c9nbbci64vnc9nyad3/",
     "icon": "https://img.gamemonetize.com/y5wrz49xk5c5a7c9nbbci64vnc9nyad3/512x384.jpg",
     "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Chill Math Averaging",
-    "url": "https://html5.gamemonetize.co/x5gjp9vq78jihq0401cstb5dnlwd4wzy/",
-    "icon": "https://img.gamemonetize.com/x5gjp9vq78jihq0401cstb5dnlwd4wzy/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Poppy Playtime Space Fly",
-    "url": "https://html5.gamemonetize.co/b47y3dknn47ghyt98y1ztt6px5qmuo4r/",
-    "icon": "https://img.gamemonetize.com/b47y3dknn47ghyt98y1ztt6px5qmuo4r/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Count Master Match Color Run",
-    "url": "https://html5.gamemonetize.co/ki5cf54ed60olnb9cu4igtkmda5zj0wr/",
-    "icon": "https://img.gamemonetize.com/ki5cf54ed60olnb9cu4igtkmda5zj0wr/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Qolor Quiz Game",
-    "url": "https://html5.gamemonetize.co/hv8qf1d46xce0o3pb9ln4a8js1c26md7/",
-    "icon": "https://img.gamemonetize.com/hv8qf1d46xce0o3pb9ln4a8js1c26md7/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Driver fast",
-    "url": "https://html5.gamemonetize.co/1c3ko6qs3plggl0a3cy9abpj0hmlk8lw/",
-    "icon": "https://img.gamemonetize.com/1c3ko6qs3plggl0a3cy9abpj0hmlk8lw/512x384.jpg",
-    "genre": "Racing",
-    "newest": true
-  },
-  {
-    "title": "Swipe Box",
-    "url": "https://html5.gamemonetize.co/pogf1r30bsriqp1xc6uq3w7482qdbtdr/",
-    "icon": "https://img.gamemonetize.com/pogf1r30bsriqp1xc6uq3w7482qdbtdr/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Slime Arcade Run",
-    "url": "https://html5.gamemonetize.co/3mrwquc5sy5xpmx3jimhufq0s6ne8qxd/",
-    "icon": "https://img.gamemonetize.com/3mrwquc5sy5xpmx3jimhufq0s6ne8qxd/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Block Mover   Unlock Your Brain",
-    "url": "https://html5.gamemonetize.co/lzqyfr7oj6mx7fa2f3n8pi736y9i9q2j/",
-    "icon": "https://img.gamemonetize.com/lzqyfr7oj6mx7fa2f3n8pi736y9i9q2j/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Giraffe Battle Io",
-    "url": "https://html5.gamemonetize.co/ogr13hod5ff8mfu8y5rh305di4r6mmja/",
-    "icon": "https://img.gamemonetize.com/ogr13hod5ff8mfu8y5rh305di4r6mmja/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Dice Puzzle Flowers!",
-    "url": "https://html5.gamemonetize.co/zekzq3s0kniqrharx60ktfzo7yrb7aup/",
-    "icon": "https://img.gamemonetize.com/zekzq3s0kniqrharx60ktfzo7yrb7aup/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Home Rush The Fish War",
-    "url": "https://html5.gamemonetize.co/qopeb4icv6in54sldnbutbxy0dm4f3e8/",
-    "icon": "https://img.gamemonetize.com/qopeb4icv6in54sldnbutbxy0dm4f3e8/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Barbie Coloring Books",
-    "url": "https://html5.gamemonetize.co/7p0gfs3fdbxgt5k1sf9hm8wylecednub/",
-    "icon": "https://img.gamemonetize.com/7p0gfs3fdbxgt5k1sf9hm8wylecednub/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Train Artillery Adventure",
-    "url": "https://html5.gamemonetize.co/832z4kzoyofk6t55sx46g607096blcnd/",
-    "icon": "https://img.gamemonetize.com/832z4kzoyofk6t55sx46g607096blcnd/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Run Stickman Run",
-    "url": "https://html5.gamemonetize.co/le7cm6h29gc6gos1ko2r1muclu99smtj/",
-    "icon": "https://img.gamemonetize.com/le7cm6h29gc6gos1ko2r1muclu99smtj/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Farm of Words",
-    "url": "https://html5.gamemonetize.co/5xszqqp0loo3kkj64jq6bzyevk4yrmzv/",
-    "icon": "https://img.gamemonetize.com/5xszqqp0loo3kkj64jq6bzyevk4yrmzv/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Mart Puzzle Flower Match",
-    "url": "https://html5.gamemonetize.co/uo5kv6toqt9ls8bzejwsrc961xu4mkzx/",
-    "icon": "https://img.gamemonetize.com/uo5kv6toqt9ls8bzejwsrc961xu4mkzx/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "MergeButerfly: 2048!",
-    "url": "https://html5.gamemonetize.co/203tuhevf5u5btzbqedkakp8ymw362ji/",
-    "icon": "https://img.gamemonetize.com/203tuhevf5u5btzbqedkakp8ymw362ji/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Count Master: Crowd Runner 3D",
-    "url": "https://html5.gamemonetize.co/27e1daygmn0v9rdj1ce533s7hqi2puja/",
-    "icon": "https://img.gamemonetize.com/27e1daygmn0v9rdj1ce533s7hqi2puja/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Army Commander Craft",
-    "url": "https://html5.gamemonetize.co/6qyslr7m1f6adzjgaroa7mfgcrapsegd/",
-    "icon": "https://img.gamemonetize.com/6qyslr7m1f6adzjgaroa7mfgcrapsegd/512x384.jpg",
-    "genre": "Shooting",
-    "newest": true
-  },
-  {
-    "title": "Kitty Squad Winter Dress up",
-    "url": "https://html5.gamemonetize.co/lcqnkzgq0hd9g0k3rtbioogb4vofvif8/",
-    "icon": "https://img.gamemonetize.com/lcqnkzgq0hd9g0k3rtbioogb4vofvif8/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Chill Math Division",
-    "url": "https://html5.gamemonetize.co/90anzkwpigevn0kg01f7t2d8uvbcvtvx/",
-    "icon": "https://img.gamemonetize.com/90anzkwpigevn0kg01f7t2d8uvbcvtvx/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Dominoes classic duel",
-    "url": "https://html5.gamemonetize.co/l3njgmefn0e3h9ih3zyhyctgjj2jlpsv/",
-    "icon": "https://img.gamemonetize.com/l3njgmefn0e3h9ih3zyhyctgjj2jlpsv/512x384.jpg",
-    "genre": "Multiplayer",
-    "newest": true
-  },
-  {
-    "title": "Diamond Digger",
-    "url": "https://html5.gamemonetize.co/hp8kibm59oby5q1kbj1yq7l6f2n9x838/",
-    "icon": "https://img.gamemonetize.com/hp8kibm59oby5q1kbj1yq7l6f2n9x838/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Retake Beat Box",
-    "url": "https://html5.gamemonetize.co/3llos0rv1123h52b98hngq806d2c8j0c/",
-    "icon": "https://img.gamemonetize.com/3llos0rv1123h52b98hngq806d2c8j0c/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Beach Volley Clash",
-    "url": "https://html5.gamemonetize.co/158487q1u8me9wtra4wd7nrk5qz3hq4y/",
-    "icon": "https://img.gamemonetize.com/158487q1u8me9wtra4wd7nrk5qz3hq4y/512x384.jpg",
-    "genre": "Sports",
-    "newest": true
-  },
-  {
-    "title": "Spinning Skibidi Toilet Flappy Minecraft",
-    "url": "https://html5.gamemonetize.co/uar07jl5y25zv705fbb3ogks1n818isi/",
-    "icon": "https://img.gamemonetize.com/uar07jl5y25zv705fbb3ogks1n818isi/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Candy Twist Quest",
-    "url": "https://html5.gamemonetize.co/ws4gh59qcx3gc0pmfs48m13pi8y260js/",
-    "icon": "https://img.gamemonetize.com/ws4gh59qcx3gc0pmfs48m13pi8y260js/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Rocket Evolution   Destroy the Map!",
-    "url": "https://html5.gamemonetize.co/z3dqdwscdzxljthw8vivou81p549ykdt/",
-    "icon": "https://img.gamemonetize.com/z3dqdwscdzxljthw8vivou81p549ykdt/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "BTS Simpsons Coloring Book",
-    "url": "https://html5.gamemonetize.co/f80z6p0ze3qdapsbygwcyh0u6dtn2lm0/",
-    "icon": "https://img.gamemonetize.com/f80z6p0ze3qdapsbygwcyh0u6dtn2lm0/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Pet Tile Master",
-    "url": "https://html5.gamemonetize.co/dqfx3iy7q9ba88cmu3267a42gnnlcxed/",
-    "icon": "https://img.gamemonetize.com/dqfx3iy7q9ba88cmu3267a42gnnlcxed/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Winter Mahjong",
-    "url": "https://html5.gamemonetize.co/gl960e5v262jajawa0v8sp5pxmrartcv/",
-    "icon": "https://img.gamemonetize.com/gl960e5v262jajawa0v8sp5pxmrartcv/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Draw War",
-    "url": "https://html5.gamemonetize.co/gggjzdrli2wklz90wyv09vtd1bjrwl3t/",
-    "icon": "https://img.gamemonetize.com/gggjzdrli2wklz90wyv09vtd1bjrwl3t/512x384.jpg",
-    "genre": "Fighting",
-    "newest": true
-  },
-  {
-    "title": "Renovation!",
-    "url": "https://html5.gamemonetize.co/zbu7imnkmtb90kevp0u92rwmgl2d1ap8/",
-    "icon": "https://img.gamemonetize.com/zbu7imnkmtb90kevp0u92rwmgl2d1ap8/512x384.jpg",
-    "genre": "3D",
-    "newest": true
-  },
-  {
-    "title": "Sprunki Memory Game",
-    "url": "https://html5.gamemonetize.co/b8luqlja0cx3y69zzni9ah10z0lxd05f/",
-    "icon": "https://img.gamemonetize.com/b8luqlja0cx3y69zzni9ah10z0lxd05f/512x384.jpg",
-    "genre": "Clicker",
-    "newest": true
-  },
-  {
-    "title": "Chicken Charge Race",
-    "url": "https://html5.gamemonetize.co/ke4vy782ty8050ibma7ngjqsfgeegg7s/",
-    "icon": "https://img.gamemonetize.com/ke4vy782ty8050ibma7ngjqsfgeegg7s/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Merge Animals 2048!",
-    "url": "https://html5.gamemonetize.co/fqzbzcncgxe213j4vvraznmhe6sminie/",
-    "icon": "https://img.gamemonetize.com/fqzbzcncgxe213j4vvraznmhe6sminie/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Hoop Stack   Sort Puzzle Game",
-    "url": "https://html5.gamemonetize.co/w4fl93r07raosopumiuh6lee2x61sr7j/",
-    "icon": "https://img.gamemonetize.com/w4fl93r07raosopumiuh6lee2x61sr7j/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Animal Kingdom Mahjong",
-    "url": "https://html5.gamemonetize.co/mr795djak6yi8d96vcvaylwy22jotvu6/",
-    "icon": "https://img.gamemonetize.com/mr795djak6yi8d96vcvaylwy22jotvu6/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Army Fight 3d",
-    "url": "https://html5.gamemonetize.co/qh4zlgzcfll8dsqu50g9g43569yd9bgh/",
-    "icon": "https://img.gamemonetize.com/qh4zlgzcfll8dsqu50g9g43569yd9bgh/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Baby Taylor Black Friday Storekeeper",
-    "url": "https://html5.gamemonetize.co/bewurqn0k6xzltwhbopkd5snqnie8qfc/",
-    "icon": "https://img.gamemonetize.com/bewurqn0k6xzltwhbopkd5snqnie8qfc/512x384.jpg",
-    "genre": "Girls",
-    "newest": true
-  },
-  {
-    "title": "Stickman Huggy Party Duo",
-    "url": "https://html5.gamemonetize.co/us299ne1hbpos1ahpnu22jzl6rmr9xz0/",
-    "icon": "https://img.gamemonetize.com/us299ne1hbpos1ahpnu22jzl6rmr9xz0/512x384.jpg",
-    "genre": "Adventure",
-    "newest": true
-  },
-  {
-    "title": "Mystic Journey",
-    "url": "https://html5.gamemonetize.co/3btr458c5bqp9kp9qlbnhfpnf1j5c810/",
-    "icon": "https://img.gamemonetize.com/3btr458c5bqp9kp9qlbnhfpnf1j5c810/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Merge Pumpkins: Halloween!",
-    "url": "https://html5.gamemonetize.co/do5mlxhiiz6bxkce695rne3wsivglsj7/",
-    "icon": "https://img.gamemonetize.com/do5mlxhiiz6bxkce695rne3wsivglsj7/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Squid Obby Game 2Player",
-    "url": "https://html5.gamemonetize.co/tjw1x8uvaxn755yvq8w5458o0j9iwaea/",
-    "icon": "https://img.gamemonetize.com/tjw1x8uvaxn755yvq8w5458o0j9iwaea/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Pop It Antistress",
-    "url": "https://html5.gamemonetize.co/zevkztwiln45txzjp2p4xrgx37a9a413/",
-    "icon": "https://img.gamemonetize.com/zevkztwiln45txzjp2p4xrgx37a9a413/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
-    "title": "Physics Balls 2",
-    "url": "https://html5.gamemonetize.co/kcee6w7wx0vjdvc110tbvwny95upfzpb/",
-    "icon": "https://img.gamemonetize.com/kcee6w7wx0vjdvc110tbvwny95upfzpb/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Delivery Chaos",
-    "url": "https://html5.gamemonetize.co/eu4buymu00t3bphsff8lcctsjmxm0kqt/",
-    "icon": "https://img.gamemonetize.com/eu4buymu00t3bphsff8lcctsjmxm0kqt/512x384.jpg",
-    "genre": "Racing",
     "newest": true
   },
   {
@@ -49756,6 +49665,13 @@
     "newest": true
   },
   {
+    "title": "Sky Bus Mega Ramp Drive",
+    "url": "https://html5.gamemonetize.co/a02km4qyipo77qsylzqktgxlm2sia2tf/",
+    "icon": "https://img.gamemonetize.com/a02km4qyipo77qsylzqktgxlm2sia2tf/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
     "title": "Drag Race X",
     "url": "https://html5.gamemonetize.co/wu16paev51m4jnlhvv7wsvl7tjixwl7t/",
     "icon": "https://img.gamemonetize.com/wu16paev51m4jnlhvv7wsvl7tjixwl7t/512x384.jpg",
@@ -49941,6 +49857,20 @@
     "title": "Tanks",
     "url": "https://html5.gamemonetize.co/cfn9xlk5tka8b4v7gz255k7tcqesqali/",
     "icon": "https://img.gamemonetize.com/cfn9xlk5tka8b4v7gz255k7tcqesqali/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Driver fast",
+    "url": "https://html5.gamemonetize.co/1c3ko6qs3plggl0a3cy9abpj0hmlk8lw/",
+    "icon": "https://img.gamemonetize.com/1c3ko6qs3plggl0a3cy9abpj0hmlk8lw/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Delivery Chaos",
+    "url": "https://html5.gamemonetize.co/eu4buymu00t3bphsff8lcctsjmxm0kqt/",
+    "icon": "https://img.gamemonetize.com/eu4buymu00t3bphsff8lcctsjmxm0kqt/512x384.jpg",
     "genre": "Racing",
     "newest": true
   },
@@ -66080,6 +66010,20 @@
     "newest": true
   },
   {
+    "title": "FRAGMENT",
+    "url": "https://html5.gamemonetize.co/bxj43j2b4om02pg3nzf11oqflng06wwu/",
+    "icon": "https://img.gamemonetize.com/bxj43j2b4om02pg3nzf11oqflng06wwu/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Frog Adventure",
+    "url": "https://html5.gamemonetize.co/4rskvzksbpjd52lsalqeazyest2fpqdp/",
+    "icon": "https://img.gamemonetize.com/4rskvzksbpjd52lsalqeazyest2fpqdp/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
     "title": "GhosTrick The Sacred War",
     "url": "https://html5.gamemonetize.co/lo04qoqpa8lx8340ezn2ftje86vt74qp/",
     "icon": "https://img.gamemonetize.com/lo04qoqpa8lx8340ezn2ftje86vt74qp/512x384.jpg",
@@ -66367,6 +66311,48 @@
     "newest": true
   },
   {
+    "title": "Poppy Playtime Space Fly",
+    "url": "https://html5.gamemonetize.co/b47y3dknn47ghyt98y1ztt6px5qmuo4r/",
+    "icon": "https://img.gamemonetize.com/b47y3dknn47ghyt98y1ztt6px5qmuo4r/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Count Master Match Color Run",
+    "url": "https://html5.gamemonetize.co/ki5cf54ed60olnb9cu4igtkmda5zj0wr/",
+    "icon": "https://img.gamemonetize.com/ki5cf54ed60olnb9cu4igtkmda5zj0wr/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Slime Arcade Run",
+    "url": "https://html5.gamemonetize.co/3mrwquc5sy5xpmx3jimhufq0s6ne8qxd/",
+    "icon": "https://img.gamemonetize.com/3mrwquc5sy5xpmx3jimhufq0s6ne8qxd/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Train Artillery Adventure",
+    "url": "https://html5.gamemonetize.co/832z4kzoyofk6t55sx46g607096blcnd/",
+    "icon": "https://img.gamemonetize.com/832z4kzoyofk6t55sx46g607096blcnd/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Run Stickman Run",
+    "url": "https://html5.gamemonetize.co/le7cm6h29gc6gos1ko2r1muclu99smtj/",
+    "icon": "https://img.gamemonetize.com/le7cm6h29gc6gos1ko2r1muclu99smtj/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Count Master: Crowd Runner 3D",
+    "url": "https://html5.gamemonetize.co/27e1daygmn0v9rdj1ce533s7hqi2puja/",
+    "icon": "https://img.gamemonetize.com/27e1daygmn0v9rdj1ce533s7hqi2puja/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
     "title": "Pixcade 2 Player Escape",
     "url": "https://html5.gamemonetize.co/mvmjkf5ad4s4hp5pek2mxdf303yivfnm/",
     "icon": "https://img.gamemonetize.com/mvmjkf5ad4s4hp5pek2mxdf303yivfnm/512x384.jpg",
@@ -66374,9 +66360,51 @@
     "newest": true
   },
   {
+    "title": "Diamond Digger",
+    "url": "https://html5.gamemonetize.co/hp8kibm59oby5q1kbj1yq7l6f2n9x838/",
+    "icon": "https://img.gamemonetize.com/hp8kibm59oby5q1kbj1yq7l6f2n9x838/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Spinning Skibidi Toilet Flappy Minecraft",
+    "url": "https://html5.gamemonetize.co/uar07jl5y25zv705fbb3ogks1n818isi/",
+    "icon": "https://img.gamemonetize.com/uar07jl5y25zv705fbb3ogks1n818isi/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Candy Twist Quest",
+    "url": "https://html5.gamemonetize.co/ws4gh59qcx3gc0pmfs48m13pi8y260js/",
+    "icon": "https://img.gamemonetize.com/ws4gh59qcx3gc0pmfs48m13pi8y260js/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Chicken Charge Race",
+    "url": "https://html5.gamemonetize.co/ke4vy782ty8050ibma7ngjqsfgeegg7s/",
+    "icon": "https://img.gamemonetize.com/ke4vy782ty8050ibma7ngjqsfgeegg7s/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
     "title": "DanDan Slime Unblocked",
     "url": "https://html5.gamemonetize.co/1qvwtw8ix7ggb9hfdgu5y5k13qwjr5u7/",
     "icon": "https://img.gamemonetize.com/1qvwtw8ix7ggb9hfdgu5y5k13qwjr5u7/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Mystic Journey",
+    "url": "https://html5.gamemonetize.co/3btr458c5bqp9kp9qlbnhfpnf1j5c810/",
+    "icon": "https://img.gamemonetize.com/3btr458c5bqp9kp9qlbnhfpnf1j5c810/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Squid Obby Game 2Player",
+    "url": "https://html5.gamemonetize.co/tjw1x8uvaxn755yvq8w5458o0j9iwaea/",
+    "icon": "https://img.gamemonetize.com/tjw1x8uvaxn755yvq8w5458o0j9iwaea/512x384.jpg",
     "genre": "Arcade",
     "newest": true
   },
@@ -95403,13 +95431,6 @@
     "newest": true
   },
   {
-    "title": "Destroy The Corona Virus",
-    "url": "https://html5.gamemonetize.co/pzv9frsh8e58umn9syyqj4pmsb9kxidn/",
-    "icon": "https://img.gamemonetize.com/pzv9frsh8e58umn9syyqj4pmsb9kxidn/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
     "title": "Scary Reptiles Coloring",
     "url": "https://html5.gamemonetize.co/tsxoarjkrsalj7vrxrgyl1f24ks5egw7/",
     "icon": "https://img.gamemonetize.com/tsxoarjkrsalj7vrxrgyl1f24ks5egw7/512x384.jpg",
@@ -95434,20 +95455,6 @@
     "title": "Unfair Mario 2",
     "url": "https://html5.gamemonetize.co/qgl05beol63hqce3394cznamgcf4i0o8/",
     "icon": "https://img.gamemonetize.com/qgl05beol63hqce3394cznamgcf4i0o8/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Angry Infected 2D",
-    "url": "https://html5.gamemonetize.co/yfnnrh8v7k19fl30ze4kr6w5w22j8g66/",
-    "icon": "https://img.gamemonetize.com/yfnnrh8v7k19fl30ze4kr6w5w22j8g66/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Angry shooting Emoji",
-    "url": "https://html5.gamemonetize.co/3612ey6yu07i3cylo3h0zqsvj9q8mh1q/",
-    "icon": "https://img.gamemonetize.com/3612ey6yu07i3cylo3h0zqsvj9q8mh1q/512x384.jpg",
     "genre": "Arcade",
     "newest": true
   },
@@ -96687,6 +96694,13 @@
     "title": "Wickey Adventure",
     "url": "https://html5.gamemonetize.co/kh8mri3a3hyrxqmqcxvipggs0tyed7xy/",
     "icon": "https://img.gamemonetize.com/kh8mri3a3hyrxqmqcxvipggs0tyed7xy/512x384.jpg",
+    "genre": "Adventure",
+    "newest": true
+  },
+  {
+    "title": "Stickman Huggy Party Duo",
+    "url": "https://html5.gamemonetize.co/us299ne1hbpos1ahpnu22jzl6rmr9xz0/",
+    "icon": "https://img.gamemonetize.com/us299ne1hbpos1ahpnu22jzl6rmr9xz0/512x384.jpg",
     "genre": "Adventure",
     "newest": true
   },
@@ -110978,6 +110992,13 @@
     "newest": true
   },
   {
+    "title": "Beach Volley Clash",
+    "url": "https://html5.gamemonetize.co/158487q1u8me9wtra4wd7nrk5qz3hq4y/",
+    "icon": "https://img.gamemonetize.com/158487q1u8me9wtra4wd7nrk5qz3hq4y/512x384.jpg",
+    "genre": "Sports",
+    "newest": true
+  },
+  {
     "title": "Car Repair And Wash",
     "url": "https://html5.gamemonetize.co/bn8u1uqsj4gk6m0q0572qswffawq6soq/",
     "icon": "https://img.gamemonetize.com/bn8u1uqsj4gk6m0q0572qswffawq6soq/512x384.jpg",
@@ -118048,6 +118069,27 @@
     "newest": true
   },
   {
+    "title": "Labubu Shooter",
+    "url": "https://html5.gamemonetize.co/klzoqsmeofr7ylbhwhbwy9znj3n4ucsw/",
+    "icon": "https://img.gamemonetize.com/klzoqsmeofr7ylbhwhbwy9znj3n4ucsw/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Arrow Survival: 15 Seconds",
+    "url": "https://html5.gamemonetize.co/oqyu2giimhs2eegfvn1wd9xo5p862dpz/",
+    "icon": "https://img.gamemonetize.com/oqyu2giimhs2eegfvn1wd9xo5p862dpz/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Pixel Wings",
+    "url": "https://html5.gamemonetize.co/64exbye6je3ruqutnkml53j69649y9o6/",
+    "icon": "https://img.gamemonetize.com/64exbye6je3ruqutnkml53j69649y9o6/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
     "title": "Mission Kill Italian Brainrot",
     "url": "https://html5.gamemonetize.co/nb0lo74rxsor1etgta1c6md890erfct8/",
     "icon": "https://img.gamemonetize.com/nb0lo74rxsor1etgta1c6md890erfct8/512x384.jpg",
@@ -118317,6 +118359,13 @@
     "title": "Zombie City Polygon Survival",
     "url": "https://html5.gamemonetize.co/1zaujujxlldglgal798nxmm5imr74c8h/",
     "icon": "https://img.gamemonetize.com/1zaujujxlldglgal798nxmm5imr74c8h/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
+    "title": "Army Commander Craft",
+    "url": "https://html5.gamemonetize.co/6qyslr7m1f6adzjgaroa7mfgcrapsegd/",
+    "icon": "https://img.gamemonetize.com/6qyslr7m1f6adzjgaroa7mfgcrapsegd/512x384.jpg",
     "genre": "Shooting",
     "newest": true
   },
