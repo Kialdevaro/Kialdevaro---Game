@@ -1,5 +1,40 @@
 [
   {
+    "title": "Rip Current",
+    "url": "https://html5.gamemonetize.co/vbo9npsljeyb01zyjzcv15lypi97e1m2/",
+    "icon": "https://img.gamemonetize.com/vbo9npsljeyb01zyjzcv15lypi97e1m2/512x384.jpg",
+    "genre": "Sports",
+    "newest": true
+  },
+  {
+    "title": "Gravel Kings",
+    "url": "https://html5.gamemonetize.co/vf94ae9tzmlnd8ocrk4fup3nhijhggov/",
+    "icon": "https://img.gamemonetize.com/vf94ae9tzmlnd8ocrk4fup3nhijhggov/512x384.jpg",
+    "genre": "Sports",
+    "newest": true
+  },
+  {
+    "title": "Stormline",
+    "url": "https://html5.gamemonetize.co/8r67vum1qlo90x1s0p2ovzdgpqw6e8qz/",
+    "icon": "https://img.gamemonetize.com/8r67vum1qlo90x1s0p2ovzdgpqw6e8qz/512x384.jpg",
+    "genre": "Sports",
+    "newest": true
+  },
+  {
+    "title": "Sunchaser GT",
+    "url": "https://html5.gamemonetize.co/7f617ld8pxz53ev5bpi049c1yzt3j6g1/",
+    "icon": "https://img.gamemonetize.com/7f617ld8pxz53ev5bpi049c1yzt3j6g1/512x384.jpg",
+    "genre": "Racing",
+    "newest": true
+  },
+  {
+    "title": "Ice Ring Breaker",
+    "url": "https://html5.gamemonetize.co/u9xdr5khkl6lcizj8ppc1l83gdjlyshu/",
+    "icon": "https://img.gamemonetize.com/u9xdr5khkl6lcizj8ppc1l83gdjlyshu/512x384.jpg",
+    "genre": "Shooting",
+    "newest": true
+  },
+  {
     "title": "Wake Thief",
     "url": "https://html5.gamemonetize.co/i0wl90ipmim9dygam7mk51jx63h9kxh8/",
     "icon": "https://img.gamemonetize.com/i0wl90ipmim9dygam7mk51jx63h9kxh8/512x384.jpg",
@@ -34979,13 +35014,6 @@
     "newest": true
   },
   {
-    "title": "Physics: Electro Magnetism Quiz",
-    "url": "https://html5.gamemonetize.co/fi7gbbxtopjxhbm6j2kyufuxc0coam9i/",
-    "icon": "https://img.gamemonetize.com/fi7gbbxtopjxhbm6j2kyufuxc0coam9i/512x384.jpg",
-    "genre": "Hypercasual",
-    "newest": true
-  },
-  {
     "title": "Foodies 2048",
     "url": "https://html5.gamemonetize.co/jcudjznlfifbu3le2mgo5215rpdd1713/",
     "icon": "https://img.gamemonetize.com/jcudjznlfifbu3le2mgo5215rpdd1713/512x384.jpg",
@@ -41843,41 +41871,6 @@
     "url": "https://html5.gamemonetize.co/emrw0pl8r61oghqr4e7rhei8ebldoocd/",
     "icon": "https://img.gamemonetize.com/emrw0pl8r61oghqr4e7rhei8ebldoocd/512x384.jpg",
     "genre": "Action",
-    "newest": true
-  },
-  {
-    "title": "sokoban:puzzle game",
-    "url": "https://html5.gamemonetize.co/hejref8l6r0omms0tmbw95xzvem8ftqe/",
-    "icon": "https://img.gamemonetize.com/hejref8l6r0omms0tmbw95xzvem8ftqe/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Mahjong My World",
-    "url": "https://html5.gamemonetize.co/3d307vohvv2jjw65tt0bccidi327x54l/",
-    "icon": "https://img.gamemonetize.com/3d307vohvv2jjw65tt0bccidi327x54l/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Flappy Twist",
-    "url": "https://html5.gamemonetize.co/o0hke3znuxl3mgwfs4z069tspyjiy6bu/",
-    "icon": "https://img.gamemonetize.com/o0hke3znuxl3mgwfs4z069tspyjiy6bu/512x384.jpg",
-    "genre": "Puzzles",
-    "newest": true
-  },
-  {
-    "title": "Weapon Survivor",
-    "url": "https://html5.gamemonetize.co/il6zfmm5mz5v9prx247i9lyzllds0kbt/",
-    "icon": "https://img.gamemonetize.com/il6zfmm5mz5v9prx247i9lyzllds0kbt/512x384.jpg",
-    "genre": "Arcade",
-    "newest": true
-  },
-  {
-    "title": "Stickman Collect Run",
-    "url": "https://html5.gamemonetize.co/y5wrz49xk5c5a7c9nbbci64vnc9nyad3/",
-    "icon": "https://img.gamemonetize.com/y5wrz49xk5c5a7c9nbbci64vnc9nyad3/512x384.jpg",
-    "genre": "Arcade",
     "newest": true
   },
   {
@@ -66307,6 +66300,20 @@
     "title": "Roll Classic",
     "url": "https://html5.gamemonetize.co/nka4bj7gu2f4ms2bruo8kc6bq6o95j4f/",
     "icon": "https://img.gamemonetize.com/nka4bj7gu2f4ms2bruo8kc6bq6o95j4f/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Weapon Survivor",
+    "url": "https://html5.gamemonetize.co/il6zfmm5mz5v9prx247i9lyzllds0kbt/",
+    "icon": "https://img.gamemonetize.com/il6zfmm5mz5v9prx247i9lyzllds0kbt/512x384.jpg",
+    "genre": "Arcade",
+    "newest": true
+  },
+  {
+    "title": "Stickman Collect Run",
+    "url": "https://html5.gamemonetize.co/y5wrz49xk5c5a7c9nbbci64vnc9nyad3/",
+    "icon": "https://img.gamemonetize.com/y5wrz49xk5c5a7c9nbbci64vnc9nyad3/512x384.jpg",
     "genre": "Arcade",
     "newest": true
   },
